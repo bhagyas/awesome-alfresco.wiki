@@ -1,8 +1,19 @@
 
 Here you find a list of tutorials by the community on building ADF applications.
 
+== Introduction and Basics
+
 - FIRST LOOK AT ALFRESCO DEVELOPMENT FRAMEWORK (ADF)- 
  https://www.armedia.com/blog/first-look-alfresco-development-framework-adf/ 
 - ADF 101 - Getting Started with Alfresco Application Development - https://community.alfresco.com/docs/DOC-6600-adf-101-getting-started-with-alfresco-application-development-framework
-- How To Add The New Sidenav Layout Component In Your ADF App - https://alfresco-ext.jiveon.com/community/application-development-framework/blog/authors/eugenio_romano
+- [ADF Tutorial] Chapter one: N00b here! - http://community.venzia.es/adf-tutorial/
 - [ADF Tutorial] Chapter two: Angular is the new black - http://community.venzia.es/adf-tutorial-angular-is-the-new-black/
+- Getting Up and Running With the New ADF Example: Alfresco Content App ASAP - https://www.linkedin.com/pulse/getting-up-running-new-adf-example-alfresco-content-app-bindu-wavell/
+- Alfresco Development Framework in action - http://fcorti.com/2016/09/05/alfresco-development-framework-in-action/
+
+== Extending ADF
+- How To Add The New Sidenav Layout Component In Your ADF App - https://alfresco-ext.jiveon.com/community/application-development-framework/blog/authors/eugenio_romano
+
+
+== Alfresco Content Application
+- Our approach for extending Alfresco ADF applications - http://www.keensoft.es/en/approach-extending-alfresco-adf-applications/
