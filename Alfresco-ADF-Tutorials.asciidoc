@@ -1,8 +1,9 @@
 
-Here you find a list of tutorials by the community on building ADF applications.
+Here you find a list of tutorials by the community on building Alfresco Application Development Framework (ADF) applications.
 
 == Introduction and Basics
 
+- Alfresco Application Development Framework - https://www.alfresco.com/ArchiTech/Talk2
 - FIRST LOOK AT ALFRESCO DEVELOPMENT FRAMEWORK (ADF)- 
  https://www.armedia.com/blog/first-look-alfresco-development-framework-adf/ 
 - ADF 101 - Getting Started with Alfresco Application Development - https://community.alfresco.com/docs/DOC-6600-adf-101-getting-started-with-alfresco-application-development-framework
@@ -11,6 +12,8 @@ Here you find a list of tutorials by the community on building ADF applications.
 - Getting Up and Running With the New ADF Example: Alfresco Content App ASAP - https://www.linkedin.com/pulse/getting-up-running-new-adf-example-alfresco-content-app-bindu-wavell/
 - Alfresco Development Framework in action - http://fcorti.com/2016/09/05/alfresco-development-framework-in-action/
 - Getting Started with Alfresco ADF Component - http://www.enprowess.com/blogs/alfresco-adf-component/
+- Alfresco Development Framework – the next big thing in Alfresco - https://www.redpill-linpro.com/blogs/digital-business-platform/alfresco-development-framework-next-big-thing-alfresco
+
 
 === Presentations
 - A real ADF experience - http://beecon.buzz/2017/assets/files/F42/A%20real%20ADF%20experience-3.pdf
