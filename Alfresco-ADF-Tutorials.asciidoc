@@ -1,6 +1,9 @@
 
 Here you find a list of tutorials by the community on building Alfresco Application Development Framework (ADF) applications.
 
+=== Contribution to this list
+Please feel free to contribute any additional tutorials or resources you create or have encountered. You can create an issue on the issue tracker to have it listed if you are lacking time to make an edit.
+
 == Primary Resources
 - Application Development Framework - https://community.alfresco.com/community/application-development-framework
 - Official Getting Started Tutorials - https://community.alfresco.com/community/application-development-framework/pages/get-started?platform=awesome-alfresco 
