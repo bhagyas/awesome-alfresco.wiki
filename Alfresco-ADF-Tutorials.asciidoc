@@ -5,6 +5,7 @@ Here you find a list of tutorials by the community on building Alfresco Applicat
 == Primary Resources
 - Application Development Framework - https://community.alfresco.com/community/application-development-framework
 - Official Getting Started Tutorials - https://community.alfresco.com/community/application-development-framework/pages/get-started?platform=awesome-alfresco 
+- Angular Components GitHub Tutorials - https://github.com/Alfresco/alfresco-ng2-components/tree/development/docs/tutorials
 - Gitter Channel - https://gitter.im/Alfresco/alfresco-ng2-components
 
 == Introduction and Basics
