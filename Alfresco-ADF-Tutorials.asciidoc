@@ -35,7 +35,7 @@ Here you find a list of tutorials by the community on building Alfresco Applicat
 === Contributing to this list
 Please feel free to contribute any additional tutorials or resources you create or have encountered. 
 
-==== Meta
-- https://twitter.com/AngelBorroy/status/1113714171382726656 
-
 You can create an issue on the issue tracker to have it listed if you are lacking time to make an edit.
+
+=== Meta
+- https://twitter.com/AngelBorroy/status/1113714171382726656 
