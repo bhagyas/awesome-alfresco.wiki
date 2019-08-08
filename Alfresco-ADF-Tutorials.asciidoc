@@ -31,6 +31,8 @@ Here you find a list of tutorials by the community on building Alfresco Applicat
 
 == Alfresco Content Application
 - Our approach for extending Alfresco ADF applications - http://www.keensoft.es/en/approach-extending-alfresco-adf-applications/
+- Creating an Advanced Search Form using Alfresco ADF to run on Alfresco Content Application - https://github.com/rjmfernandes/advancedsearch
+- Extending Alfresco Content Application (Official Guide) - https://alfresco-content-app.netlify.com/#/extending/
 
 === Contributing to this list
 Please feel free to contribute any additional tutorials or resources you create or have encountered. 
